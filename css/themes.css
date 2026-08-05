@@ -1,0 +1,52 @@
+/* ==========================================================================
+   Themes — Light (default, above) / Dark overrides
+   ========================================================================== */
+
+html[data-theme="dark"] {
+  --color-primary: #24A98D;
+  --color-primary-hover: #2BC2A2;
+  --color-primary-active: #1E8C74;
+  --color-primary-light: rgba(36, 169, 141, 0.14);
+  --color-primary-border: rgba(36, 169, 141, 0.35);
+
+  --color-accent: #6B98FF;
+  --color-accent-light: rgba(107, 152, 255, 0.14);
+
+  --color-success: #34B278;
+  --color-success-light: rgba(52, 178, 120, 0.14);
+  --color-warning: #E0A83E;
+  --color-warning-light: rgba(224, 168, 62, 0.14);
+  --color-danger: #E5695A;
+  --color-danger-light: rgba(229, 105, 90, 0.14);
+  --color-info: #6B98FF;
+  --color-info-light: rgba(107, 152, 255, 0.14);
+
+  --bg-app: #0E1416;
+  --bg-surface: #161D20;
+  --bg-surface-alt: #1B2327;
+  --bg-sidebar: #121819;
+  --bg-topbar: rgba(18, 24, 25, 0.82);
+  --bg-hover: #1F282B;
+  --bg-active: #223330;
+  --bg-input: #1B2327;
+  --bg-overlay: rgba(3, 6, 7, 0.6);
+  --bg-skeleton: #212A2D;
+
+  --border-color: #263136;
+  --border-color-strong: #344247;
+
+  --text-primary: #EAF1F1;
+  --text-secondary: #9FB0B5;
+  --text-tertiary: #6C7C81;
+  --text-inverse: #0E1416;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 6px 18px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 20px 46px rgba(0, 0, 0, 0.5);
+  --shadow-primary-glow: 0 10px 28px rgba(36, 169, 141, 0.25);
+}
+
+html[data-theme="dark"] img.theme-invert {
+  filter: invert(1);
+}

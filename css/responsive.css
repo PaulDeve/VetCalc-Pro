@@ -1,0 +1,57 @@
+/* ==========================================================================
+   Responsive
+   ========================================================================== */
+
+/* Laptop / small desktop */
+@media (max-width: 1080px) {
+  .grid-cols-main { grid-template-columns: 1fr; }
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Tablet */
+@media (max-width: 860px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "topbar"
+      "main";
+  }
+  .sidebar {
+    position: fixed; left: 0; top: 0; bottom: 0;
+    width: var(--sidebar-w);
+    transform: translateX(-100%);
+    transition: transform var(--dur-base) var(--ease-out);
+    box-shadow: var(--shadow-lg);
+  }
+  .sidebar.open { transform: translateX(0); }
+  .app-shell.sidebar-collapsed .sidebar { width: var(--sidebar-w); }
+  .app-shell.sidebar-collapsed .sidebar-brand-text,
+  .app-shell.sidebar-collapsed .sidebar-section-label,
+  .app-shell.sidebar-collapsed .nav-label,
+  .app-shell.sidebar-collapsed .kbd-hint { display: block; }
+  .app-shell.sidebar-collapsed .nav-link { justify-content: flex-start; }
+  .sidebar-backdrop.open { display: block; }
+  .sidebar-toggle-mobile { display: inline-flex !important; }
+  .sidebar-collapse-btn { display: none; }
+
+  .main-content { padding: var(--sp-5) var(--sp-4) calc(var(--sp-16) + 56px); }
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .bottom-nav { display: flex; }
+  .fab { display: none; }
+  .clock-widget { display: none; }
+}
+
+/* Mobile */
+@media (max-width: 560px) {
+  .topbar { padding: 0 var(--sp-3); }
+  .status-pill span.label-text { display: none; }
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+  .readout-dose .value { font-size: var(--fs-3xl); }
+  .readout-grid { grid-template-columns: 1fr 1fr; }
+  .readout-grid > div:nth-child(2) { border-right: none; }
+  .view-header { flex-direction: column; align-items: flex-start; }
+  .toast-stack { top: auto; bottom: calc(64px + env(safe-area-inset-bottom) + 12px); right: var(--sp-3); left: var(--sp-3); width: auto; }
+  .modal { max-width: 100%; border-radius: var(--radius-lg) var(--radius-lg) 0 0; position: fixed; bottom: 0; left: 0; right: 0; max-height: 90vh; }
+  .modal-overlay { align-items: flex-end; padding: 0; }
+  .sidebar-brand-mark { width: 26px; height: 26px; }
+}

@@ -1,0 +1,145 @@
+/* ==========================================================================
+   VetCalc Pro — Design Tokens
+   ========================================================================== */
+
+:root {
+  /* --- Brand / clinical palette --- */
+  --color-primary-h: 168;
+  --color-primary: #0E6B5C;
+  --color-primary-hover: #0B5548;
+  --color-primary-active: #094539;
+  --color-primary-light: #E3F2EF;
+  --color-primary-border: #BEE1DA;
+
+  --color-accent: #2F6FED;
+  --color-accent-light: #E8EFFE;
+
+  --color-success: #1B8A5A;
+  --color-success-light: #E5F5EC;
+  --color-warning: #B7791F;
+  --color-warning-light: #FBF1DF;
+  --color-danger: #C0392B;
+  --color-danger-light: #FBE9E7;
+  --color-info: #2F6FED;
+  --color-info-light: #E8EFFE;
+
+  /* --- Surfaces --- */
+  --bg-app: #F3F6F7;
+  --bg-surface: #FFFFFF;
+  --bg-surface-alt: #FAFBFC;
+  --bg-sidebar: #FCFDFD;
+  --bg-topbar: rgba(255, 255, 255, 0.82);
+  --bg-hover: #EEF2F3;
+  --bg-active: #E6EEEC;
+  --bg-input: #FFFFFF;
+  --bg-overlay: rgba(15, 23, 25, 0.45);
+  --bg-skeleton: #E9EDEE;
+
+  /* --- Borders --- */
+  --border-color: #E4E9EB;
+  --border-color-strong: #D3DADD;
+  --border-focus: var(--color-primary);
+
+  /* --- Text --- */
+  --text-primary: #182124;
+  --text-secondary: #5B6B70;
+  --text-tertiary: #8B9AA0;
+  --text-inverse: #FFFFFF;
+  --text-on-primary: #FFFFFF;
+
+  /* --- Typography --- */
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Code", "Roboto Mono", Consolas, "Liberation Mono", monospace;
+
+  --fs-2xs: 0.6875rem;
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.8125rem;
+  --fs-base: 0.9375rem;
+  --fs-md: 1.0625rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: 1.5rem;
+  --fs-2xl: 1.875rem;
+  --fs-3xl: 2.5rem;
+  --fs-4xl: 3.25rem;
+
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  --lh-tight: 1.2;
+  --lh-normal: 1.5;
+  --lh-relaxed: 1.7;
+
+  /* --- Spacing scale --- */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-10: 40px;
+  --sp-12: 48px;
+  --sp-16: 64px;
+
+  /* --- Radii --- */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --radius-full: 999px;
+
+  /* --- Shadows --- */
+  --shadow-xs: 0 1px 2px rgba(16, 24, 26, 0.05);
+  --shadow-sm: 0 1px 3px rgba(16, 24, 26, 0.07), 0 1px 2px rgba(16, 24, 26, 0.04);
+  --shadow-md: 0 6px 16px rgba(16, 24, 26, 0.08), 0 2px 4px rgba(16, 24, 26, 0.04);
+  --shadow-lg: 0 16px 40px rgba(16, 24, 26, 0.14), 0 4px 10px rgba(16, 24, 26, 0.06);
+  --shadow-focus: 0 0 0 3px var(--color-primary-border);
+  --shadow-primary-glow: 0 8px 24px rgba(14, 107, 92, 0.28);
+
+  /* --- Motion --- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 340ms;
+
+  /* --- Layout --- */
+  --topbar-h: 52px;
+  --sidebar-w: 248px;
+  --sidebar-w-collapsed: 72px;
+  --content-max: 1180px;
+
+  /* --- Z-index --- */
+  --z-sidebar: 40;
+  --z-topbar: 50;
+  --z-dropdown: 60;
+  --z-modal-overlay: 80;
+  --z-modal: 81;
+  --z-toast: 90;
+  --z-splash: 100;
+}
+
+/* Font-size preference multiplier, set by settings */
+[data-font-size="sm"] { font-size: 14px; }
+[data-font-size="md"] { font-size: 15.5px; }
+[data-font-size="lg"] { font-size: 17px; }
+
+/* Reduce/disable motion when user turns animations off in settings */
+[data-motion="off"] * ,
+[data-motion="off"] *::before,
+[data-motion="off"] *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
